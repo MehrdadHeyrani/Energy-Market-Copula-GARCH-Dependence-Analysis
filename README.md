@@ -13,7 +13,7 @@ This notebook models the **dependence structure** between each regional power hu
 4. **Vine copulas** — C-vine, D-vine, R-vine on the full portfolio, compared by LogLik/AIC/BIC.
 
 ## Data Source
-EIA Weekly Underground Storage data.
+EIA .
 ## Results Preview
 ```
 ════════════════════════════════════════════════════════════════════════
